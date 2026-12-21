@@ -1,0 +1,54 @@
+import type { Metadata } from "next";
+import { LegalPageLayout } from "@/components/LegalPageLayout";
+
+export const metadata: Metadata = {
+  title: "Account Logout, Deactivation & Deletion Policy",
+  description:
+    "Understand how logging out, temporarily deactivating your Crushzo account for 30 days, and OTP-verified permanent account deletion work.",
+};
+
+const TOC = [
+  { id: "logout", title: "1. Logout" },
+  { id: "account-deactivation", title: "2. Account Deactivation" },
+  { id: "permanent-deletion", title: "3. Permanent Account Deletion" },
+];
+
+export default function AccountLogoutDeactivationDeletionPolicyPage() {
+  return (
+    <LegalPageLayout
+      title="Account Logout, Deactivation & Deletion Policy"
+      subtitle="Clear guidelines on ending your session, temporarily deactivating your profile, and permanently deleting your Crushzo account."
+      lastUpdated="December 3, 2026"
+      contactEmail="privacy@crushzo.com"
+      toc={TOC}
+    >
+      <section id="logout" className="space-y-3">
+        <h2>1. Logout</h2>
+        <p>
+          Users can log out of Crushzo at any time. Logging out only ends their current session.
+          All account information and personal data remain stored in the database.
+        </p>
+      </section>
+
+      <section id="account-deactivation" className="space-y-3">
+        <h2>2. Account Deactivation</h2>
+        <p>
+          Users can temporarily deactivate their Crushzo account. Their profile will no longer be
+          visible to other users. Account data will remain stored securely for{" "}
+          <strong>30 days</strong>. If the user does not reactivate their account within 30 days,
+          their account and associated personal data will be permanently deleted.
+        </p>
+      </section>
+
+      <section id="permanent-deletion" className="space-y-3">
+        <h2>3. Permanent Account Deletion</h2>
+        <p>
+          Users can request permanent account deletion by verifying an OTP sent to their
+          registered mobile number. After successful OTP verification, their account and associated
+          personal data will be permanently deleted, subject to legally required data retention.
+          This action cannot be undone.
+        </p>
+      </section>
+    </LegalPageLayout>
+  );
+}
