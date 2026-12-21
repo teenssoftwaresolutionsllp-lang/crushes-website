@@ -55,7 +55,7 @@ export function QrCodeSvg({ size = 160, className = "" }: QrCodeSvgProps) {
               width={0.92}
               height={0.92}
               rx={0.2}
-              fill="#1E1522"
+              fill="#082F2F"
             />
           ) : null
         )
@@ -74,7 +74,7 @@ export function QrCodeSvg({ size = 160, className = "" }: QrCodeSvgProps) {
         width={3.4}
         height={3.4}
         rx={0.8}
-        fill="#FE3562"
+        fill="#017373"
       />
       <path
         d={`M ${viewSize / 2} ${viewSize / 2 + 1.0} C ${viewSize / 2} ${viewSize / 2 + 1.0} ${viewSize / 2 - 1.1} ${viewSize / 2 + 0.2} ${viewSize / 2 - 1.1} ${viewSize / 2 - 0.5} C ${viewSize / 2 - 1.1} ${viewSize / 2 - 0.9} ${viewSize / 2 - 0.75} ${viewSize / 2 - 1.2} ${viewSize / 2 - 0.4} ${viewSize / 2 - 1.2} C ${viewSize / 2 - 0.18} ${viewSize / 2 - 1.2} ${viewSize / 2} ${viewSize / 2 - 1.0} ${viewSize / 2} ${viewSize / 2 - 0.85} C ${viewSize / 2} ${viewSize / 2 - 1.0} ${viewSize / 2 + 0.18} ${viewSize / 2 - 1.2} ${viewSize / 2 + 0.4} ${viewSize / 2 - 1.2} C ${viewSize / 2 + 0.75} ${viewSize / 2 - 1.2} ${viewSize / 2 + 1.1} ${viewSize / 2 - 0.9} ${viewSize / 2 + 1.1} ${viewSize / 2 - 0.5} C ${viewSize / 2 + 1.1} ${viewSize / 2 + 0.2} ${viewSize / 2} ${viewSize / 2 + 1.0} ${viewSize / 2} ${viewSize / 2 + 1.0} Z`}

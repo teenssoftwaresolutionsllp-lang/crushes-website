@@ -173,7 +173,7 @@ export default function TermsOfUsePage() {
         <h2>2.10 Governing Law &amp; Contact</h2>
         <p>
           These Terms are governed by the laws of India. For legal notices or questions, contact{" "}
-          <a href="mailto:legal@crushzo.com" className="font-bold text-[#FE3562] hover:underline">
+          <a href="mailto:legal@crushzo.com" className="font-bold text-[#017373] hover:underline">
             legal@crushzo.com
           </a>
           .

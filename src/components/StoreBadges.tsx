@@ -25,8 +25,8 @@ export function StoreBadges({
         rel="noopener noreferrer"
         className={`inline-flex items-center gap-3 rounded-full px-5 py-3 text-left transition-all hover:-translate-y-0.5 ${
           variant === "light"
-            ? "bg-white text-[#1E1522] shadow-md hover:bg-[#FFF9FB]"
-            : "bg-[#1E1522] text-white shadow-md hover:bg-[#163D3B]"
+            ? "bg-white text-[#082F2F] shadow-md hover:bg-[#F2FDFE]"
+            : "bg-[#082F2F] text-white shadow-md hover:bg-[#163D3B]"
         }`}
       >
         <svg className="h-5 w-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
@@ -47,7 +47,7 @@ export function StoreBadges({
         className={`inline-flex items-center gap-3 rounded-full px-5 py-3 text-left transition-all hover:-translate-y-0.5 ${
           variant === "light"
             ? "bg-white/15 text-white border border-white/30 hover:bg-white/25"
-            : "bg-white text-[#DB2777] border border-[#A7E3D4] shadow-sm hover:bg-[#FFF0F5]"
+            : "bg-white text-[#017373] border border-[#A7E3D4] shadow-sm hover:bg-[#E8FCFD]"
         }`}
       >
         <svg className="h-5 w-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">

@@ -78,7 +78,7 @@ export default function ChildSafetyPage() {
           <li>Use the in-app Report button immediately, and/or</li>
           <li>
             Email our Child Safety Team directly at{" "}
-            <a href="mailto:safety@crushzo.com" className="font-bold text-[#FE3562] hover:underline">
+            <a href="mailto:safety@crushzo.com" className="font-bold text-[#017373] hover:underline">
               safety@crushzo.com
             </a>{" "}
             with the subject line <strong>&ldquo;URGENT: Child Safety Report&rdquo;</strong>.

@@ -57,27 +57,27 @@ export default function HomePage() {
   return (
     <>
       {/* 1. Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#FFF0F5] via-[#FFF9FB] to-white pt-10 pb-16 sm:pt-16 sm:pb-24">
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#E8FCFD] via-[#F2FDFE] to-white pt-10 pb-16 sm:pt-16 sm:pb-24">
         <div
-          className="absolute top-0 right-0 -z-10 h-96 w-96 rounded-full bg-[#FFE4EC]/80 blur-3xl"
+          className="absolute top-0 right-0 -z-10 h-96 w-96 rounded-full bg-[#D6FAFD]/80 blur-3xl"
           aria-hidden="true"
         />
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7 space-y-6 animate-fade-up">
-              <div className="inline-flex items-center gap-2 rounded-full bg-[#FFE4EC] border border-[#A7E3D4] px-4 py-1.5 text-xs font-bold text-[#DB2777]">
-                <ShieldCheck className="h-4 w-4 text-[#FE3562]" />
+              <div className="inline-flex items-center gap-2 rounded-full bg-[#D6FAFD] border border-[#A7E3D4] px-4 py-1.5 text-xs font-bold text-[#017373]">
+                <ShieldCheck className="h-4 w-4 text-[#017373]" />
                 18+ Only • Government ID &amp; Live Selfie Verified
               </div>
 
-              <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.08] tracking-tight text-[#1E1522]">
-                Find your <span className="text-[#FE3562]">Perfect match.</span>
+              <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.08] tracking-tight text-[#082F2F]">
+                Find your <span className="text-[#017373]">Perfect match.</span>
                 <br />
-                <span className="text-[#1E1522]">Verified profiles,</span>{" "}
-                <span className="text-[#DB2777]">Real people.</span>
+                <span className="text-[#082F2F]">Verified profiles,</span>{" "}
+                <span className="text-[#017373]">Real people.</span>
               </h1>
 
-              <p className="max-w-xl text-base sm:text-lg text-[#6B5E6B] leading-relaxed">
+              <p className="max-w-xl text-base sm:text-lg text-[#416666] leading-relaxed">
                 Meet authentic, KYC-verified 18+ singles across India. No catfish, no bots—just
                 meaningful connections powered by Trust Scores, shared vibes, and city-first
                 matching.
@@ -87,25 +87,25 @@ export default function HomePage() {
 
               {/* Compact Interactive QR Preview Strip */}
               <div className="pt-4 flex flex-wrap items-center gap-4">
-                <div className="inline-flex items-center gap-3 rounded-2xl bg-white border border-[#FCE7F3] p-2.5 pr-4 shadow-sm">
-                  <QrCodeSvg size={54} className="border border-[#FCE7F3]" />
+                <div className="inline-flex items-center gap-3 rounded-2xl bg-white border border-[#B8F2F6] p-2.5 pr-4 shadow-sm">
+                  <QrCodeSvg size={54} className="border border-[#B8F2F6]" />
                   <div>
-                    <p className="text-xs font-bold text-[#1E1522]">
+                    <p className="text-xs font-bold text-[#082F2F]">
                       Instant Mobile Install
                     </p>
-                    <p className="text-[11px] text-[#6B5E6B]">
+                    <p className="text-[11px] text-[#416666]">
                       Scan with iOS or Android camera
                     </p>
                   </div>
                 </div>
-                <div className="flex items-center gap-4 text-xs text-[#6B5E6B]">
+                <div className="flex items-center gap-4 text-xs text-[#416666]">
                   <div>
-                    <div className="text-sm font-bold text-[#1E1522]">100% KYC</div>
+                    <div className="text-sm font-bold text-[#082F2F]">100% KYC</div>
                     <div>ID + Selfie Checked</div>
                   </div>
-                  <div className="h-7 w-px bg-[#FCE7F3]" />
+                  <div className="h-7 w-px bg-[#B8F2F6]" />
                   <div>
-                    <div className="text-sm font-bold text-[#1E1522]">24/7 Safety</div>
+                    <div className="text-sm font-bold text-[#082F2F]">24/7 Safety</div>
                     <div>Human + AI Moderation</div>
                   </div>
                 </div>
@@ -120,16 +120,16 @@ export default function HomePage() {
       </section>
 
       {/* 2. Trust & KYC Verification Showcase ("Why Crushzo?") */}
-      <section id="why-crushzo" className="py-16 sm:py-24 bg-white border-t border-[#FCE7F3]">
+      <section id="why-crushzo" className="py-16 sm:py-24 bg-white border-t border-[#B8F2F6]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mx-auto text-center space-y-3">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF0F5] border border-[#A7E3D4] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#DB2777]">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#E8FCFD] border border-[#A7E3D4] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#017373]">
               Why Crushzo?
             </span>
-            <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl text-[#1E1522]">
+            <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl text-[#082F2F]">
               Trust built into every swipe
             </h2>
-            <p className="text-base sm:text-lg text-[#6B5E6B]">
+            <p className="text-base sm:text-lg text-[#416666]">
               We replaced guesswork with verified identity and deeper compatibility signals so you
               can focus on real chemistry.
             </p>
@@ -137,45 +137,45 @@ export default function HomePage() {
 
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Card 1: KYC */}
-            <div className="rounded-3xl bg-[#FFF9FB] border border-[#FCE7F3] p-8 sm:p-10 space-y-5 hover:border-[#F472B6] transition-colors">
-              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#FFE4EC] text-[#FE3562]">
+            <div className="rounded-3xl bg-[#F2FDFE] border border-[#B8F2F6] p-8 sm:p-10 space-y-5 hover:border-[#00E4E8] transition-colors">
+              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D6FAFD] text-[#017373]">
                 <ScanFace className="h-7 w-7" />
               </div>
-              <h3 className="font-display text-2xl sm:text-3xl text-[#1E1522]">
+              <h3 className="font-display text-2xl sm:text-3xl text-[#082F2F]">
                 Government ID + Live Selfie Verification
               </h3>
-              <p className="text-sm sm:text-base text-[#6B5E6B] leading-relaxed">
+              <p className="text-sm sm:text-base text-[#416666] leading-relaxed">
                 Every member confirms they are 18+ and who they claim to be using an official
-                Government ID—<strong className="text-[#1E1522]">Aadhaar Card, PAN, Passport, or Driving License</strong>—matched
+                Government ID—<strong className="text-[#082F2F]">Aadhaar Card, PAN, Passport, or Driving License</strong>—matched
                 against a real-time live selfie.
               </p>
-              <ul className="space-y-2.5 text-sm text-[#1E1522]">
+              <ul className="space-y-2.5 text-sm text-[#082F2F]">
                 <li className="flex items-center gap-2.5">
-                  <Check className="h-4 w-4 text-[#FE3562] shrink-0" />
+                  <Check className="h-4 w-4 text-[#017373] shrink-0" />
                   Automated face-presence &amp; selfie-matching validation
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <Check className="h-4 w-4 text-[#FE3562] shrink-0" />
+                  <Check className="h-4 w-4 text-[#017373] shrink-0" />
                   Encrypted cloud storage with strict privacy controls
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <Check className="h-4 w-4 text-[#FE3562] shrink-0" />
+                  <Check className="h-4 w-4 text-[#017373] shrink-0" />
                   Verified badge &amp; Trust Score displayed on approved profiles
                 </li>
               </ul>
             </div>
 
             {/* Card 2: Trust Score & Compatibility */}
-            <div className="rounded-3xl bg-gradient-to-br from-[#FFF0F5] to-white border border-[#A7E3D4] p-8 sm:p-10 space-y-5 hover:border-[#FE3562] transition-colors">
-              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#FE3562] text-white">
+            <div className="rounded-3xl bg-gradient-to-br from-[#E8FCFD] to-white border border-[#A7E3D4] p-8 sm:p-10 space-y-5 hover:border-[#017373] transition-colors">
+              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#017373] text-white">
                 <Sparkles className="h-7 w-7" />
               </div>
-              <h3 className="font-display text-2xl sm:text-3xl text-[#1E1522]">
+              <h3 className="font-display text-2xl sm:text-3xl text-[#082F2F]">
                 Trust Score &amp; Smart Compatibility
               </h3>
-              <p className="text-sm sm:text-base text-[#6B5E6B] leading-relaxed">
+              <p className="text-sm sm:text-base text-[#416666] leading-relaxed">
                 Go beyond surface-level photos. Crushzo combines automated checks and human review
-                into a transparent <strong className="text-[#1E1522]">Trust Score</strong>, while
+                into a transparent <strong className="text-[#082F2F]">Trust Score</strong>, while
                 matching you on what actually matters.
               </p>
               <div className="grid grid-cols-2 gap-3 pt-1">
@@ -187,14 +187,14 @@ export default function HomePage() {
                 ].map((pill) => (
                   <div
                     key={pill}
-                    className="flex items-center gap-2 rounded-xl bg-white border border-[#FCE7F3] px-3.5 py-2.5 text-xs sm:text-sm font-semibold text-[#1E1522]"
+                    className="flex items-center gap-2 rounded-xl bg-white border border-[#B8F2F6] px-3.5 py-2.5 text-xs sm:text-sm font-semibold text-[#082F2F]"
                   >
-                    <Heart className="h-3.5 w-3.5 text-[#FE3562] fill-[#FE3562] shrink-0" />
+                    <Heart className="h-3.5 w-3.5 text-[#017373] fill-[#017373] shrink-0" />
                     {pill}
                   </div>
                 ))}
               </div>
-              <p className="text-xs text-[#6B5E6B]">
+              <p className="text-xs text-[#416666]">
                 Backed by continuous automated + human moderation to keep community trust high.
               </p>
             </div>
@@ -203,7 +203,7 @@ export default function HomePage() {
       </section>
 
       {/* 3. Crushzo Gold Membership Section */}
-      <section className="py-16 sm:py-24 bg-white border-t border-[#FCE7F3]">
+      <section className="py-16 sm:py-24 bg-white border-t border-[#B8F2F6]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <div className="max-w-2xl space-y-3">
@@ -211,17 +211,17 @@ export default function HomePage() {
                 <Crown className="h-3.5 w-3.5" />
                 Crushzo Gold
               </span>
-              <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl text-[#1E1522]">
+              <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl text-[#082F2F]">
                 Elevate your matching experience
               </h2>
-              <p className="text-base text-[#6B5E6B]">
+              <p className="text-base text-[#416666]">
                 Start free with full KYC safety, or upgrade to Crushzo Gold inside the mobile app
                 for unlimited likes and deeper insights.
               </p>
             </div>
             <Link
               href="/gold"
-              className="inline-flex items-center gap-2 text-sm font-bold text-[#FE3562] hover:underline shrink-0"
+              className="inline-flex items-center gap-2 text-sm font-bold text-[#017373] hover:underline shrink-0"
             >
               Explore all Crushzo Gold perks
               <ArrowRight className="h-4 w-4" />
@@ -230,64 +230,64 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Free Member */}
-            <div className="rounded-3xl bg-[#FFF9FB] border border-[#FCE7F3] p-8 space-y-6">
+            <div className="rounded-3xl bg-[#F2FDFE] border border-[#B8F2F6] p-8 space-y-6">
               <div>
-                <h3 className="text-xl font-bold text-[#1E1522]">Free Member</h3>
-                <p className="mt-1 text-sm text-[#6B5E6B]">
+                <h3 className="text-xl font-bold text-[#082F2F]">Free Member</h3>
+                <p className="mt-1 text-sm text-[#416666]">
                   Everything you need to verify, match, and chat safely.
                 </p>
               </div>
-              <ul className="space-y-3 text-sm text-[#1E1522]">
+              <ul className="space-y-3 text-sm text-[#082F2F]">
                 <li className="flex items-center gap-2.5">
-                  <Check className="h-4 w-4 text-[#FE3562]" />
+                  <Check className="h-4 w-4 text-[#017373]" />
                   18+ Government ID + Live Selfie Verification
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <Check className="h-4 w-4 text-[#FE3562]" />
+                  <Check className="h-4 w-4 text-[#017373]" />
                   Daily curated likes &amp; smart discovery feeds
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <Check className="h-4 w-4 text-[#FE3562]" />
+                  <Check className="h-4 w-4 text-[#017373]" />
                   Text, image &amp; audio messaging with matches
                 </li>
-                <li className="flex items-center gap-2.5 text-[#6B5E6B]">
-                  <X className="h-4 w-4 text-rose-300" />
+                <li className="flex items-center gap-2.5 text-[#416666]">
+                  <X className="h-4 w-4 text-cyan-300" />
                   See who viewed your profile
                 </li>
-                <li className="flex items-center gap-2.5 text-[#6B5E6B]">
-                  <X className="h-4 w-4 text-rose-300" />
+                <li className="flex items-center gap-2.5 text-[#416666]">
+                  <X className="h-4 w-4 text-cyan-300" />
                   Advanced compatibility filters &amp; profile boost
                 </li>
               </ul>
             </div>
 
             {/* Crushzo Gold */}
-            <div className="rounded-3xl bg-gradient-to-br from-[#701A45] via-[#250D1A] to-[#1E1522] text-white p-8 space-y-6 shadow-xl relative overflow-hidden">
+            <div className="rounded-3xl bg-gradient-to-br from-[#014E4E] via-[#013B3B] to-[#082F2F] text-white p-8 space-y-6 shadow-xl relative overflow-hidden">
               <div className="flex items-center justify-between">
                 <div>
                   <h3 className="text-xl font-bold text-white flex items-center gap-2">
                     Crushzo Gold
                     <Crown className="h-5 w-5 text-amber-400" />
                   </h3>
-                  <p className="mt-1 text-sm text-rose-200/80">
+                  <p className="mt-1 text-sm text-cyan-200/80">
                     For members who want maximum visibility and control.
                   </p>
                 </div>
-                <span className="rounded-full bg-[#FE3562] px-3 py-1 text-xs font-bold text-white">
+                <span className="rounded-full bg-[#017373] px-3 py-1 text-xs font-bold text-white">
                   Popular
                 </span>
               </div>
-              <ul className="space-y-3 text-sm text-rose-50">
+              <ul className="space-y-3 text-sm text-cyan-50">
                 <li className="flex items-center gap-2.5">
-                  <Heart className="h-4 w-4 text-[#FE3562] fill-[#FE3562]" />
+                  <Heart className="h-4 w-4 text-[#017373] fill-[#017373]" />
                   <strong>Unlimited Likes</strong> across all discovery categories
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <Eye className="h-4 w-4 text-[#F9A8D4]" />
+                  <Eye className="h-4 w-4 text-[#00F5FF]" />
                   <strong>See Profile Viewers</strong> in real time
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <SlidersHorizontal className="h-4 w-4 text-[#F472B6]" />
+                  <SlidersHorizontal className="h-4 w-4 text-[#00E4E8]" />
                   <strong>Advanced Compatibility Filters</strong> (lifestyle, education &amp; more)
                 </li>
                 <li className="flex items-center gap-2.5">
@@ -310,18 +310,18 @@ export default function HomePage() {
       </section>
 
       {/* 5. Safety & Community Promise Banner */}
-      <section id="safety" className="py-14 bg-[#FFF0F5] border-y border-[#A7E3D4]">
+      <section id="safety" className="py-14 bg-[#E8FCFD] border-y border-[#A7E3D4]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
             <div className="max-w-2xl space-y-3">
-              <div className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1 text-xs font-bold text-[#DB2777] border border-[#A7E3D4]">
-                <ShieldCheck className="h-4 w-4 text-[#FE3562]" />
+              <div className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1 text-xs font-bold text-[#017373] border border-[#A7E3D4]">
+                <ShieldCheck className="h-4 w-4 text-[#017373]" />
                 Safety &amp; Community Promise
               </div>
-              <h2 className="font-display text-2xl sm:text-4xl text-[#1E1522]">
+              <h2 className="font-display text-2xl sm:text-4xl text-[#082F2F]">
                 Strictly 18+. Zero tolerance for fake profiles or harassment.
               </h2>
-              <p className="text-sm sm:text-base text-[#332238] leading-relaxed">
+              <p className="text-sm sm:text-base text-[#0E4A4A] leading-relaxed">
                 Crushzo enforces mandatory age-gating, 24/7 automated and human moderation, and
                 instant in-app Block, Report, and Unmatch tools.
               </p>
@@ -329,13 +329,13 @@ export default function HomePage() {
             <div className="flex flex-wrap gap-3 shrink-0">
               <Link
                 href="/safety-guidelines"
-                className="rounded-full bg-[#FE3562] px-5 py-3 text-sm font-bold text-white hover:bg-[#155749] transition-colors"
+                className="rounded-full bg-[#017373] px-5 py-3 text-sm font-bold text-white hover:bg-[#155749] transition-colors"
               >
                 Safety Guidelines
               </Link>
               <Link
                 href="/child-safety"
-                className="rounded-full bg-white border border-[#F472B6]/50 px-5 py-3 text-sm font-bold text-[#DB2777] hover:bg-[#FFE4EC]/60 transition-colors"
+                className="rounded-full bg-white border border-[#00E4E8]/50 px-5 py-3 text-sm font-bold text-[#017373] hover:bg-[#D6FAFD]/60 transition-colors"
               >
                 Child Safety Policy
               </Link>
@@ -345,13 +345,13 @@ export default function HomePage() {
       </section>
 
       {/* 6. FAQ Accordion */}
-      <section className="py-16 sm:py-24 bg-[#FFF9FB]">
+      <section className="py-16 sm:py-24 bg-[#F2FDFE]">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="text-center space-y-3">
-            <span className="inline-flex items-center rounded-full bg-[#FFE4EC] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#DB2777]">
+            <span className="inline-flex items-center rounded-full bg-[#D6FAFD] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#017373]">
               Questions &amp; Answers
             </span>
-            <h2 className="font-display text-3xl sm:text-4xl text-[#1E1522]">
+            <h2 className="font-display text-3xl sm:text-4xl text-[#082F2F]">
               Frequently asked questions
             </h2>
           </div>
@@ -361,7 +361,7 @@ export default function HomePage() {
           <div className="text-center">
             <Link
               href="/support"
-              className="inline-flex items-center gap-2 text-sm font-bold text-[#FE3562] hover:underline"
+              className="inline-flex items-center gap-2 text-sm font-bold text-[#017373] hover:underline"
             >
               Visit the full Crushzo Support Center
               <ArrowRight className="h-4 w-4" />

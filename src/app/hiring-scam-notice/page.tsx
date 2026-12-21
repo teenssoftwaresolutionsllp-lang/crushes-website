@@ -25,7 +25,7 @@ export default function HiringScamNoticePage() {
     >
       <section id="sec-4-1" className="space-y-3">
         <h2>4.1 No Fees for Employment</h2>
-        <div className="rounded-2xl bg-[#FFF0F5] border border-[#A7E3D4] p-5 text-sm text-[#1E1522]">
+        <div className="rounded-2xl bg-[#E8FCFD] border border-[#A7E3D4] p-5 text-sm text-[#082F2F]">
           <strong>Important:</strong> Crushzo never charges any application fee, registration fee,
           security deposit, training fee, background-check fee, or equipment fee at any stage of
           our hiring process.
@@ -70,11 +70,11 @@ export default function HiringScamNoticePage() {
           <li>Preserve screenshots, email headers, phone numbers, and chat logs.</li>
           <li>
             Forward the details to{" "}
-            <a href="mailto:careers@crushzo.com" className="font-bold text-[#FE3562] hover:underline">
+            <a href="mailto:careers@crushzo.com" className="font-bold text-[#017373] hover:underline">
               careers@crushzo.com
             </a>{" "}
             or{" "}
-            <a href="mailto:legal@crushzo.com" className="font-bold text-[#FE3562] hover:underline">
+            <a href="mailto:legal@crushzo.com" className="font-bold text-[#017373] hover:underline">
               legal@crushzo.com
             </a>{" "}
             so we can investigate and take action, and report the incident to your local

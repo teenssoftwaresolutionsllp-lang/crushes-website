@@ -19,11 +19,11 @@ export function Navbar() {
   const { openModal } = useDownloadModal();
 
   return (
-    <header className="sticky top-0 z-40 w-full bg-white/90 backdrop-blur-md border-b border-[#FCE7F3]">
+    <header className="sticky top-0 z-40 w-full bg-white/90 backdrop-blur-md border-b border-[#B8F2F6]">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8 h-16 sm:h-20">
         <Link
           href="/"
-          className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FE3562] rounded-lg"
+          className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#017373] rounded-lg"
           aria-label="Crushzo Home"
         >
           <BrandLogo size="md" />
@@ -34,7 +34,7 @@ export function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-[#1E1522] hover:text-[#FE3562] transition-colors"
+              className="text-sm font-medium text-[#082F2F] hover:text-[#017373] transition-colors"
             >
               {link.label}
             </Link>
@@ -54,7 +54,7 @@ export function Navbar() {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="md:hidden inline-flex items-center justify-center rounded-xl p-2 text-[#1E1522] hover:bg-[#FFF0F5] border border-[#FCE7F3]"
+            className="md:hidden inline-flex items-center justify-center rounded-xl p-2 text-[#082F2F] hover:bg-[#E8FCFD] border border-[#B8F2F6]"
             aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
             aria-expanded={mobileOpen}
           >
@@ -64,14 +64,14 @@ export function Navbar() {
       </div>
 
       {mobileOpen && (
-        <div className="md:hidden border-t border-[#FCE7F3] bg-white px-4 py-4 space-y-3 shadow-lg">
+        <div className="md:hidden border-t border-[#B8F2F6] bg-white px-4 py-4 space-y-3 shadow-lg">
           <nav className="flex flex-col space-y-1" aria-label="Mobile navigation">
             {NAV_LINKS.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className="rounded-xl px-3 py-2.5 text-base font-medium text-[#1E1522] hover:bg-[#FFF0F5] hover:text-[#FE3562] transition-colors"
+                className="rounded-xl px-3 py-2.5 text-base font-medium text-[#082F2F] hover:bg-[#E8FCFD] hover:text-[#017373] transition-colors"
               >
                 {link.label}
               </Link>

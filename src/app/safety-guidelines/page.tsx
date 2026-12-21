@@ -99,7 +99,7 @@ export default function SafetyGuidelinesPage() {
           If you experience an emergency or immediate physical danger, contact your local law
           enforcement or emergency services immediately. To report platform safety concerns,
           contact{" "}
-          <a href="mailto:safety@crushzo.com" className="font-bold text-[#FE3562] hover:underline">
+          <a href="mailto:safety@crushzo.com" className="font-bold text-[#017373] hover:underline">
             safety@crushzo.com
           </a>
           .

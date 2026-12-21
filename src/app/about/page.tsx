@@ -21,21 +21,21 @@ const COMPANY_GALLERY = [
     title: "Hyderabad Product & Design Studio",
     caption: "Where our product, mobile, and design teams craft warm, intentional dating experiences.",
     tag: "Our Workspace",
-    gradient: "from-[#FE3562] via-[#EC4899] to-[#F472B6]",
+    gradient: "from-[#017373] via-[#00E4E8] to-[#00E4E8]",
     badge: "Hitech city, Hyderabad",
   },
   {
     title: "Trust, KYC & AI Safety Lab",
     caption: "Dedicated engineers building real-time Government ID + live selfie verification systems.",
     tag: "Safety Engineering",
-    gradient: "from-[#DB2777] via-[#115E59] to-[#0D524E]",
+    gradient: "from-[#017373] via-[#115E59] to-[#0D524E]",
     badge: "24/7 Verification",
   },
   {
     title: "Community & Moderation Hub",
     caption: "Human moderators working around the clock to keep every profile authentic and respectful.",
     tag: "Community Care",
-    gradient: "from-[#F472B6] via-[#FE3562] to-[#DB2777]",
+    gradient: "from-[#00E4E8] via-[#017373] to-[#017373]",
     badge: "Hyderabad & Delhi",
   },
 ];
@@ -75,32 +75,32 @@ export default function AboutPage() {
   return (
     <>
       {/* Hero */}
-      <section className="bg-gradient-to-b from-[#FFF0F5] via-[#FFF9FB] to-white border-b border-[#FCE7F3] py-16 sm:py-24">
+      <section className="bg-gradient-to-b from-[#E8FCFD] via-[#F2FDFE] to-white border-b border-[#B8F2F6] py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center space-y-5">
-          <span className="inline-flex items-center gap-2 rounded-full bg-[#FFE4EC] border border-[#A7E3D4] px-4 py-1.5 text-xs font-bold text-[#DB2777]">
-            <Building2 className="h-4 w-4 text-[#FE3562]" />
+          <span className="inline-flex items-center gap-2 rounded-full bg-[#D6FAFD] border border-[#A7E3D4] px-4 py-1.5 text-xs font-bold text-[#017373]">
+            <Building2 className="h-4 w-4 text-[#017373]" />
             About Crushzo
           </span>
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl text-[#1E1522] max-w-3xl mx-auto leading-tight">
-            Real people building <span className="text-[#FE3562]">real connections</span>
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl text-[#082F2F] max-w-3xl mx-auto leading-tight">
+            Real people building <span className="text-[#017373]">real connections</span>
           </h1>
-          <p className="max-w-2xl mx-auto text-base sm:text-lg text-[#6B5E6B] leading-relaxed">
+          <p className="max-w-2xl mx-auto text-base sm:text-lg text-[#416666] leading-relaxed">
             Crushzo was founded with a simple belief: online dating in India deserves real
             profiles, genuine safety, and meaningful compatibility—without the noise.
           </p>
 
           <div className="pt-4 flex flex-wrap items-center justify-center gap-6 sm:gap-10 text-left">
-            <div className="rounded-2xl bg-white border border-[#FCE7F3] px-6 py-4 shadow-sm">
-              <div className="text-2xl font-bold text-[#FE3562]">100%</div>
-              <div className="text-xs font-medium text-[#6B5E6B]">KYC Verified Profiles</div>
+            <div className="rounded-2xl bg-white border border-[#B8F2F6] px-6 py-4 shadow-sm">
+              <div className="text-2xl font-bold text-[#017373]">100%</div>
+              <div className="text-xs font-medium text-[#416666]">KYC Verified Profiles</div>
             </div>
-            <div className="rounded-2xl bg-white border border-[#FCE7F3] px-6 py-4 shadow-sm">
-              <div className="text-2xl font-bold text-[#FE3562]">6+</div>
-              <div className="text-xs font-medium text-[#6B5E6B]">Major Indian Cities</div>
+            <div className="rounded-2xl bg-white border border-[#B8F2F6] px-6 py-4 shadow-sm">
+              <div className="text-2xl font-bold text-[#017373]">6+</div>
+              <div className="text-xs font-medium text-[#416666]">Major Indian Cities</div>
             </div>
-            <div className="rounded-2xl bg-white border border-[#FCE7F3] px-6 py-4 shadow-sm">
-              <div className="text-2xl font-bold text-[#FE3562]">24/7</div>
-              <div className="text-xs font-medium text-[#6B5E6B]">Human + AI Moderation</div>
+            <div className="rounded-2xl bg-white border border-[#B8F2F6] px-6 py-4 shadow-sm">
+              <div className="text-2xl font-bold text-[#017373]">24/7</div>
+              <div className="text-xs font-medium text-[#416666]">Human + AI Moderation</div>
             </div>
           </div>
         </div>
@@ -110,14 +110,14 @@ export default function AboutPage() {
       <section className="py-16 sm:py-24 bg-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mx-auto text-center space-y-3 mb-12">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF0F5] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#DB2777]">
-              <Sparkles className="h-3.5 w-3.5 text-[#FE3562]" />
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#E8FCFD] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#017373]">
+              <Sparkles className="h-3.5 w-3.5 text-[#017373]" />
               Inside Crushzo
             </span>
-            <h2 className="font-display text-3xl sm:text-4xl text-[#1E1522]">
+            <h2 className="font-display text-3xl sm:text-4xl text-[#082F2F]">
               Our company &amp; culture
             </h2>
-            <p className="text-sm sm:text-base text-[#6B5E6B]">
+            <p className="text-sm sm:text-base text-[#416666]">
               A closer look at the spaces and teams powering Crushzo across India.
             </p>
           </div>
@@ -126,7 +126,7 @@ export default function AboutPage() {
             {COMPANY_GALLERY.map((item) => (
               <div
                 key={item.title}
-                className="group rounded-3xl bg-[#FFF9FB] border border-[#FCE7F3] overflow-hidden shadow-sm hover:shadow-xl transition-all"
+                className="group rounded-3xl bg-[#F2FDFE] border border-[#B8F2F6] overflow-hidden shadow-sm hover:shadow-xl transition-all"
               >
                 {/* Illustrated Visual Card */}
                 <div
@@ -142,15 +142,15 @@ export default function AboutPage() {
                     </span>
                     <Heart className="h-5 w-5 text-white/80 fill-white/30" />
                   </div>
-                  <div className="relative z-10 flex items-center gap-2 text-xs font-semibold text-rose-100">
+                  <div className="relative z-10 flex items-center gap-2 text-xs font-semibold text-cyan-100">
                     <MapPin className="h-4 w-4" />
                     {item.badge}
                   </div>
                 </div>
 
                 <div className="p-6 space-y-2">
-                  <h3 className="text-lg font-bold text-[#1E1522]">{item.title}</h3>
-                  <p className="text-sm text-[#6B5E6B] leading-relaxed">{item.caption}</p>
+                  <h3 className="text-lg font-bold text-[#082F2F]">{item.title}</h3>
+                  <p className="text-sm text-[#416666] leading-relaxed">{item.caption}</p>
                 </div>
               </div>
             ))}
@@ -159,17 +159,17 @@ export default function AboutPage() {
       </section>
 
       {/* Meet the Team */}
-      <section className="py-16 sm:py-24 bg-[#FFF9FB] border-t border-[#FCE7F3]">
+      <section className="py-16 sm:py-24 bg-[#F2FDFE] border-t border-[#B8F2F6]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mx-auto text-center space-y-3 mb-12">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFE4EC] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#DB2777]">
-              <Users className="h-3.5 w-3.5 text-[#FE3562]" />
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#D6FAFD] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#017373]">
+              <Users className="h-3.5 w-3.5 text-[#017373]" />
               Leadership &amp; Team
             </span>
-            <h2 className="font-display text-3xl sm:text-4xl text-[#1E1522]">
+            <h2 className="font-display text-3xl sm:text-4xl text-[#082F2F]">
               Meet the people behind Crushzo
             </h2>
-            <p className="text-sm sm:text-base text-[#6B5E6B]">
+            <p className="text-sm sm:text-base text-[#416666]">
               Product builders, safety specialists, and engineers dedicated to authentic
               connections.
             </p>
@@ -179,20 +179,20 @@ export default function AboutPage() {
             {TEAM_MEMBERS.map((member) => (
               <div
                 key={member.name}
-                className="rounded-3xl bg-white border border-[#FCE7F3] p-6 shadow-sm text-center space-y-4 hover:border-[#F472B6] transition-colors"
+                className="rounded-3xl bg-white border border-[#B8F2F6] p-6 shadow-sm text-center space-y-4 hover:border-[#00E4E8] transition-colors"
               >
-                <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-gradient-to-br from-[#FE3562] to-[#EC4899] text-white font-display text-2xl shadow-md">
+                <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-gradient-to-br from-[#017373] to-[#00E4E8] text-white font-display text-2xl shadow-md">
                   {member.initials}
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-[#1E1522]">{member.name}</h3>
-                  <p className="text-xs font-bold text-[#FE3562] mt-0.5">{member.role}</p>
-                  <p className="text-[11px] text-[#6B5E6B] mt-1 inline-flex items-center gap-1">
+                  <h3 className="text-lg font-bold text-[#082F2F]">{member.name}</h3>
+                  <p className="text-xs font-bold text-[#017373] mt-0.5">{member.role}</p>
+                  <p className="text-[11px] text-[#416666] mt-1 inline-flex items-center gap-1">
                     <MapPin className="h-3 w-3" />
                     {member.city}
                   </p>
                 </div>
-                <p className="text-xs sm:text-sm text-[#6B5E6B] leading-relaxed">
+                <p className="text-xs sm:text-sm text-[#416666] leading-relaxed">
                   {member.bio}
                 </p>
               </div>
@@ -202,23 +202,23 @@ export default function AboutPage() {
       </section>
 
       {/* Values Strip */}
-      <section className="py-14 bg-white border-t border-[#FCE7F3]">
+      <section className="py-14 bg-white border-t border-[#B8F2F6]">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="flex items-start gap-4 rounded-2xl bg-[#FFF0F5] border border-[#A7E3D4] p-6">
-            <ShieldCheck className="h-7 w-7 text-[#FE3562] shrink-0 mt-0.5" />
+          <div className="flex items-start gap-4 rounded-2xl bg-[#E8FCFD] border border-[#A7E3D4] p-6">
+            <ShieldCheck className="h-7 w-7 text-[#017373] shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-base font-bold text-[#1E1522]">Safety First, Always</h3>
-              <p className="mt-1 text-sm text-[#6B5E6B]">
+              <h3 className="text-base font-bold text-[#082F2F]">Safety First, Always</h3>
+              <p className="mt-1 text-sm text-[#416666]">
                 Every decision we make starts with member safety—from mandatory 18+ KYC to
                 instant in-app reporting.
               </p>
             </div>
           </div>
-          <div className="flex items-start gap-4 rounded-2xl bg-[#FFF0F5] border border-[#A7E3D4] p-6">
-            <Award className="h-7 w-7 text-[#FE3562] shrink-0 mt-0.5" />
+          <div className="flex items-start gap-4 rounded-2xl bg-[#E8FCFD] border border-[#A7E3D4] p-6">
+            <Award className="h-7 w-7 text-[#017373] shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-base font-bold text-[#1E1522]">Built for Real Chemistry</h3>
-              <p className="mt-1 text-sm text-[#6B5E6B]">
+              <h3 className="text-base font-bold text-[#082F2F]">Built for Real Chemistry</h3>
+              <p className="mt-1 text-sm text-[#416666]">
                 We optimize for meaningful conversations and compatible matches, not endless
                 swiping.
               </p>

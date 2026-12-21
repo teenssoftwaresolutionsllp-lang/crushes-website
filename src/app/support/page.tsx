@@ -77,16 +77,16 @@ export default function SupportPage() {
   return (
     <>
       {/* Header */}
-      <section className="bg-gradient-to-b from-[#FFF0F5] to-white border-b border-[#FCE7F3] py-16 sm:py-20">
+      <section className="bg-gradient-to-b from-[#E8FCFD] to-white border-b border-[#B8F2F6] py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center space-y-4">
-          <span className="inline-flex items-center gap-2 rounded-full bg-[#FFE4EC] border border-[#A7E3D4] px-4 py-1.5 text-xs font-bold text-[#DB2777]">
-            <LifeBuoy className="h-4 w-4 text-[#FE3562]" />
+          <span className="inline-flex items-center gap-2 rounded-full bg-[#D6FAFD] border border-[#A7E3D4] px-4 py-1.5 text-xs font-bold text-[#017373]">
+            <LifeBuoy className="h-4 w-4 text-[#017373]" />
             Crushzo Help Center
           </span>
-          <h1 className="font-display text-4xl sm:text-5xl text-[#1E1522]">
+          <h1 className="font-display text-4xl sm:text-5xl text-[#082F2F]">
             How can we help you?
           </h1>
-          <p className="max-w-2xl mx-auto text-base sm:text-lg text-[#6B5E6B]">
+          <p className="max-w-2xl mx-auto text-base sm:text-lg text-[#416666]">
             Find answers on SMS OTP login, KYC verification, safety tools, and managing your
             Crushzo account.
           </p>
@@ -94,7 +94,7 @@ export default function SupportPage() {
       </section>
 
       {/* Topic Cards */}
-      <section className="py-16 bg-[#FFF9FB]">
+      <section className="py-16 bg-[#F2FDFE]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {SUPPORT_TOPICS.map((topic) => {
@@ -102,13 +102,13 @@ export default function SupportPage() {
               return (
                 <div
                   key={topic.title}
-                  className="rounded-3xl bg-white border border-[#FCE7F3] p-6 shadow-sm space-y-3"
+                  className="rounded-3xl bg-white border border-[#B8F2F6] p-6 shadow-sm space-y-3"
                 >
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#FFF0F5] text-[#FE3562]">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#E8FCFD] text-[#017373]">
                     <Icon className="h-5 w-5" />
                   </div>
-                  <h2 className="text-lg font-bold text-[#1E1522]">{topic.title}</h2>
-                  <p className="text-sm text-[#6B5E6B] leading-relaxed">
+                  <h2 className="text-lg font-bold text-[#082F2F]">{topic.title}</h2>
+                  <p className="text-sm text-[#416666] leading-relaxed">
                     {topic.description}
                   </p>
                 </div>
@@ -119,13 +119,13 @@ export default function SupportPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-16 bg-white border-t border-[#FCE7F3]">
+      <section className="py-16 bg-white border-t border-[#B8F2F6]">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="text-center space-y-2">
-            <h2 className="font-display text-3xl sm:text-4xl text-[#1E1522]">
+            <h2 className="font-display text-3xl sm:text-4xl text-[#082F2F]">
               Common Support Questions
             </h2>
-            <p className="text-sm sm:text-base text-[#6B5E6B]">
+            <p className="text-sm sm:text-base text-[#416666]">
               Quick solutions for account access, KYC, and safety.
             </p>
           </div>
@@ -134,53 +134,53 @@ export default function SupportPage() {
       </section>
 
       {/* Contact Channels */}
-      <section className="py-16 bg-[#FFF9FB] border-t border-[#FCE7F3]">
+      <section className="py-16 bg-[#F2FDFE] border-t border-[#B8F2F6]">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-          <div className="rounded-3xl bg-white border border-[#FCE7F3] p-8 sm:p-10 shadow-sm grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <div className="rounded-3xl bg-white border border-[#B8F2F6] p-8 sm:p-10 shadow-sm grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             <div className="space-y-3">
-              <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#DB2777]">
-                <Mail className="h-4 w-4 text-[#FE3562]" />
+              <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#017373]">
+                <Mail className="h-4 w-4 text-[#017373]" />
                 Contact Our Team
               </div>
-              <h2 className="font-display text-2xl sm:text-3xl text-[#1E1522]">
+              <h2 className="font-display text-2xl sm:text-3xl text-[#082F2F]">
                 Still need a hand?
               </h2>
-              <p className="text-sm text-[#6B5E6B] leading-relaxed">
+              <p className="text-sm text-[#416666] leading-relaxed">
                 Reach out to the right Crushzo team directly so we can resolve your request fast.
               </p>
             </div>
 
             <div className="space-y-3 text-sm">
-              <div className="flex items-center justify-between rounded-2xl bg-[#FFF9FB] border border-[#FCE7F3] px-4 py-3">
-                <span className="font-medium text-[#1E1522]">General &amp; Account Support</span>
+              <div className="flex items-center justify-between rounded-2xl bg-[#F2FDFE] border border-[#B8F2F6] px-4 py-3">
+                <span className="font-medium text-[#082F2F]">General &amp; Account Support</span>
                 <a
                   href="mailto:support@crushzo.com"
-                  className="font-bold text-[#FE3562] hover:underline"
+                  className="font-bold text-[#017373] hover:underline"
                 >
                   support@crushzo.com
                 </a>
               </div>
-              <div className="flex items-center justify-between rounded-2xl bg-[#FFF9FB] border border-[#FCE7F3] px-4 py-3">
-                <span className="font-medium text-[#1E1522]">Safety &amp; Abuse Reports</span>
+              <div className="flex items-center justify-between rounded-2xl bg-[#F2FDFE] border border-[#B8F2F6] px-4 py-3">
+                <span className="font-medium text-[#082F2F]">Safety &amp; Abuse Reports</span>
                 <a
                   href="mailto:safety@crushzo.com"
-                  className="font-bold text-[#FE3562] hover:underline"
+                  className="font-bold text-[#017373] hover:underline"
                 >
                   safety@crushzo.com
                 </a>
               </div>
-              <div className="flex items-center justify-between rounded-2xl bg-[#FFF9FB] border border-[#FCE7F3] px-4 py-3">
-                <span className="font-medium text-[#1E1522]">Privacy &amp; Data Requests</span>
+              <div className="flex items-center justify-between rounded-2xl bg-[#F2FDFE] border border-[#B8F2F6] px-4 py-3">
+                <span className="font-medium text-[#082F2F]">Privacy &amp; Data Requests</span>
                 <a
                   href="mailto:privacy@crushzo.com"
-                  className="font-bold text-[#FE3562] hover:underline"
+                  className="font-bold text-[#017373] hover:underline"
                 >
                   privacy@crushzo.com
                 </a>
               </div>
               <Link
                 href="/safety-guidelines"
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#DB2777] hover:underline pt-1"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#017373] hover:underline pt-1"
               >
                 Read our Safety Guidelines
                 <ArrowRight className="h-3.5 w-3.5" />

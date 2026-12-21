@@ -66,7 +66,7 @@ export default function RootLayout({
       lang="en"
       className={`${dmSans.variable} ${dmSerif.variable} h-full scroll-smooth`}
     >
-      <body className="min-h-full flex flex-col bg-white text-[#1E1522] antialiased selection:bg-[#FFE4EC] selection:text-[#115E59]">
+      <body className="min-h-full flex flex-col bg-white text-[#082F2F] antialiased selection:bg-[#D6FAFD] selection:text-[#115E59]">
         <DownloadModalProvider>
           <Navbar />
           <main className="flex-1">{children}</main>

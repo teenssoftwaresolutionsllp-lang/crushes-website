@@ -152,7 +152,7 @@ export default function PrivacyPolicyPage() {
           </li>
           <li>Comply with applicable laws, prevent fraud, and respond to lawful requests.</li>
         </ul>
-        <p className="font-semibold text-[#1E1522]">
+        <p className="font-semibold text-[#082F2F]">
           We never sell your personal data to third parties.
         </p>
       </section>
@@ -227,7 +227,7 @@ export default function PrivacyPolicyPage() {
         </p>
         <p>
           For privacy inquiries or data requests, contact our Privacy Team / Grievance Officer at{" "}
-          <a href="mailto:privacy@crushzo.com" className="font-bold text-[#FE3562] hover:underline">
+          <a href="mailto:privacy@crushzo.com" className="font-bold text-[#017373] hover:underline">
             privacy@crushzo.com
           </a>
           .
