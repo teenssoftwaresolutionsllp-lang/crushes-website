@@ -22,8 +22,12 @@ const dmSerif = DM_Serif_Display({
 export const metadata: Metadata = {
   metadataBase: new URL("https://crushzo.com"),
   title: {
-    default: "Crushzo — Verified 18+ Dating App | Real People, Real Connections",
-    template: "%s | Crushzo",
+    default: "CrushZo — Verified 18+ Dating App | Real People, Real Connections",
+    template: "%s | CrushZo",
+  },
+  icons: {
+    icon: "/crushzo-icon.png",
+    apple: "/crushzo-icon.png",
   },
   description:
     "Find your perfect match on Crushzo, India's KYC-verified 18+ dating app. Government ID + live selfie verification, Trust Scores, and meaningful city-first connections on iOS and Android.",
@@ -39,14 +43,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: "https://crushzo.com",
-    siteName: "Crushzo",
-    title: "Crushzo — Verified 18+ Dating App | Real People, Real Connections",
+    siteName: "CrushZo",
+    title: "CrushZo — Verified 18+ Dating App | Real People, Real Connections",
     description:
       "Verified profiles, real people. Meet 18+ KYC-verified singles across India with Trust Scores and smart compatibility matching.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Crushzo — Verified 18+ Dating App",
+    title: "CrushZo — Verified 18+ Dating App",
     description:
       "Verified profiles, real people. Download Crushzo on iOS and Android.",
   },

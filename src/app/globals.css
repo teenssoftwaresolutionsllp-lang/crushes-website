@@ -100,13 +100,87 @@ body {
 }
 
 @media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
   header,
   footer,
   .no-print {
     display: none !important;
   }
+
+  html,
   body {
     background: #ffffff !important;
-    color: #000000 !important;
+    color: #111827 !important;
+    font-size: 10.5pt !important;
+    line-height: 1.55 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-page-table {
+    display: table !important;
+    width: 100% !important;
+    border-collapse: collapse !important;
+  }
+
+  .print-page-header-space {
+    display: table-header-group !important;
+  }
+
+  .print-page-footer-space {
+    display: table-footer-group !important;
+  }
+
+  .print-page-body {
+    display: table-row-group !important;
+  }
+
+  .print-document {
+    background: #ffffff !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+
+  .print-document h2 {
+    font-size: 14pt !important;
+    color: #017373 !important;
+    border-bottom: 1px solid #cbd5e1 !important;
+    padding-bottom: 4pt !important;
+    margin-top: 16pt !important;
+    margin-bottom: 8pt !important;
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+  }
+
+  .print-document h3 {
+    font-size: 11pt !important;
+    color: #0f172a !important;
+    margin-top: 10pt !important;
+    margin-bottom: 4pt !important;
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+  }
+
+  .print-document p,
+  .print-document li {
+    color: #1f2937 !important;
+    font-size: 10pt !important;
+    line-height: 1.55 !important;
+    orphans: 3;
+    widows: 3;
+  }
+
+  .print-document section {
+    break-inside: avoid-page;
   }
 }

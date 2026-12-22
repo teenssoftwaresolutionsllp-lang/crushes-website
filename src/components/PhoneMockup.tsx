@@ -57,7 +57,7 @@ export function PhoneMockup() {
           {/* App Top Bar */}
           <div className="flex items-center justify-between px-4 pt-3 pb-2 bg-white border-b border-[#B8F2F6]">
             <span className="font-display text-base text-[#082F2F]">
-              Crush<span className="text-[#017373]">zo</span>
+              Crush<span className="text-[#017373]">Zo</span>
             </span>
             <span className="inline-flex items-center gap-1 rounded-full bg-[#E8FCFD] px-2.5 py-0.5 text-[10px] font-bold text-[#017373]">
               <span className="h-1.5 w-1.5 rounded-full bg-[#017373]" />
