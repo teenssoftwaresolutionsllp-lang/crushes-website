@@ -36,15 +36,15 @@ const COMPANY_GALLERY = [
     caption: "Human moderators working around the clock to keep every profile authentic and respectful.",
     tag: "Community Care",
     gradient: "from-[#00E4E8] via-[#017373] to-[#017373]",
-    badge: "Hyderabad & Delhi",
+    badge: "Hyderabad",
   },
 ];
 
 const TEAM_MEMBERS = [
   {
-    name: "Rohan Verma",
-    role: "Co-Founder & CEO",
-    city: "Bengaluru",
+    name: "Darapureddy Sriramulu",
+    role: "Founder & CEO",
+    city: "Hyderabad",
     bio: "Focused on building safe, high-trust digital communities for young adults across India.",
     initials: "RV",
   },
@@ -58,7 +58,7 @@ const TEAM_MEMBERS = [
   {
     name: "Kabir Malhotra",
     role: "VP of Product & Design",
-    city: "Delhi",
+    city: "Hyderabad  ",
     bio: "Designs compatibility matching, city-first discovery, and thoughtful messaging experiences.",
     initials: "KM",
   },
@@ -224,6 +224,13 @@ export default function AboutPage() {
               </p>
             </div>
           </div>
+        </div>
+        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 mt-6 text-center text-sm text-[#416666]">
+          Have general inquiries or partnership questions? Reach us at{" "}
+          <a href="mailto:info@crushzo.com" className="font-bold text-[#017373] hover:underline">
+            info@crushzo.com
+          </a>
+          .
         </div>
       </section>
 

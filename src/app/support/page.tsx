@@ -49,7 +49,7 @@ const SUPPORT_FAQS: FaqItem[] = [
   {
     question: "I didn't receive my +91 SMS OTP. What should I do?",
     answer:
-      "Wait 60 seconds before requesting a new OTP, check that your mobile network signal is stable, and verify that SMS spam blockers aren't filtering transactional messages. If the issue persists, email support@crushzo.com with your device model.",
+      "Wait 60 seconds before requesting a new OTP, check that your mobile network signal is stable, and verify that SMS spam blockers aren't filtering transactional messages. If the issue persists, email support@crushzo.com   with your device model.",
   },
   {
     question: "Why was my KYC verification rejected or pending?",
@@ -163,20 +163,19 @@ export default function SupportPage() {
               <div className="flex items-center justify-between rounded-2xl bg-[#F2FDFE] border border-[#B8F2F6] px-4 py-3">
                 <span className="font-medium text-[#082F2F]">Safety &amp; Abuse Reports</span>
                 <a
-                  href="mailto:safety@crushzo.com"
+                  href="mailto:security@crushzo.com"
                   className="font-bold text-[#017373] hover:underline"
                 >
-                  safety@crushzo.com
+                  security@crushzo.com
                 </a>
               </div>
               <div className="flex items-center justify-between rounded-2xl bg-[#F2FDFE] border border-[#B8F2F6] px-4 py-3">
                 <span className="font-medium text-[#082F2F]">Privacy &amp; Data Requests</span>
                 <a
-                  href="mailto:privacy@crushzo.com"
+                  href="mailto:helpdesk@crushzo.com"
                   className="font-bold text-[#017373] hover:underline"
                 >
-                  privacy@crushzo.com
-                </a>
+                  helpdesk@crushzo.com</a>
               </div>
               <Link
                 href="/safety-guidelines"

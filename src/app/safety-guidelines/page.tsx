@@ -22,7 +22,7 @@ export default function SafetyGuidelinesPage() {
       subtitle="Your safety is our top priority. Follow these guidelines to maintain a safe, authentic, and respectful experience on Crushzo."
       lastUpdated="December 3, 2026"
       badgeText="Trust & Safety"
-      contactEmail="safety@crushzo.com"
+      contactEmail="security@crushzo.com"
       toc={TOC}
     >
       <section id="sec-3-1" className="space-y-3">
@@ -99,8 +99,8 @@ export default function SafetyGuidelinesPage() {
           If you experience an emergency or immediate physical danger, contact your local law
           enforcement or emergency services immediately. To report platform safety concerns,
           contact{" "}
-          <a href="mailto:safety@crushzo.com" className="font-bold text-[#017373] hover:underline">
-            safety@crushzo.com
+          <a href="mailto:security@crushzo.com" className="font-bold text-[#017373] hover:underline">
+            security@crushzo.com
           </a>
           .
         </p>

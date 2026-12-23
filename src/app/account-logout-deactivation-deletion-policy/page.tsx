@@ -19,7 +19,7 @@ export default function AccountLogoutDeactivationDeletionPolicyPage() {
       title="Account Logout, Deactivation & Deletion Policy"
       subtitle="Clear guidelines on ending your session, temporarily deactivating your profile, and permanently deleting your Crushzo account."
       lastUpdated="December 3, 2026"
-      contactEmail="privacy@crushzo.com"
+      contactEmail="helpdesk@crushzo.com"
       toc={TOC}
     >
       <section id="logout" className="space-y-3">

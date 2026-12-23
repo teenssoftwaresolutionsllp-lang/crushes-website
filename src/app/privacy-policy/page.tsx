@@ -23,7 +23,7 @@ export default function PrivacyPolicyPage() {
       title="Privacy Policy"
       subtitle="How Crushzo collects, uses, stores, shares, and deletes your personal data transparently."
       lastUpdated="December 3, 2026"
-      contactEmail="privacy@crushzo.com"
+      contactEmail="privacy-policy@crushzo.com"
       toc={TOC}
     >
       <section id="sec-1-1" className="space-y-3">
@@ -227,8 +227,8 @@ export default function PrivacyPolicyPage() {
         </p>
         <p>
           For privacy inquiries or data requests, contact our Privacy Team / Grievance Officer at{" "}
-          <a href="mailto:privacy@crushzo.com" className="font-bold text-[#017373] hover:underline">
-            privacy@crushzo.com
+          <a href="mailto:privacy-policy@crushzo.com" className="font-bold text-[#017373] hover:underline">
+            privacy-policy@crushzo.com
           </a>
           .
         </p>

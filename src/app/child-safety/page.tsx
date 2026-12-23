@@ -21,7 +21,7 @@ export default function ChildSafetyPage() {
       subtitle="Crushzo is strictly an adults-only (18+) platform. We maintain a zero-tolerance policy toward Child Sexual Abuse and Exploitation (CSAE) and Child Sexual Abuse Material (CSAM)."
       lastUpdated="December 3, 2026"
       badgeText="Child Safety Standards"
-      contactEmail="safety@crushzo.com"
+      contactEmail="security@crushzo.com"
       toc={TOC}
     >
       <section id="sec-5-1" className="space-y-3">
@@ -78,8 +78,8 @@ export default function ChildSafetyPage() {
           <li>Use the in-app Report button immediately, and/or</li>
           <li>
             Email our Child Safety Team directly at{" "}
-            <a href="mailto:safety@crushzo.com" className="font-bold text-[#017373] hover:underline">
-              safety@crushzo.com
+            <a href="mailto:security@crushzo.com" className="font-bold text-[#017373] hover:underline">
+              security@crushzo.com
             </a>{" "}
             with the subject line <strong>&ldquo;URGENT: Child Safety Report&rdquo;</strong>.
           </li>

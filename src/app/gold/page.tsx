@@ -170,11 +170,18 @@ export default function GoldPage() {
             </div>
           </div>
 
-          <div className="mt-8 text-center">
+          <div className="mt-8 text-center space-y-4">
             <DownloadTriggerButton>
               <Crown className="h-4 w-4" />
               Get Gold in the App
             </DownloadTriggerButton>
+            <p className="text-sm text-[#416666]">
+              Questions about Crushzo Gold or subscriptions? Email us at{" "}
+              <a href="mailto:info@crushzo.com" className="font-bold text-[#017373] hover:underline">
+                info@crushzo.com
+              </a>
+              .
+            </p>
           </div>
         </div>
       </section>

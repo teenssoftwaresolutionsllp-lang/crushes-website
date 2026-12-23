@@ -26,7 +26,7 @@ export default function TermsOfUsePage() {
       title="Terms & Conditions"
       subtitle="The rules and commitments governing your use of the Crushzo mobile applications and services."
       lastUpdated="December 3, 2026"
-      contactEmail="legal@crushzo.com"
+      contactEmail="privacy-policy@crushzo.com"
       toc={TOC}
     >
       <section id="sec-2-1" className="space-y-3">
@@ -173,8 +173,8 @@ export default function TermsOfUsePage() {
         <h2>2.10 Governing Law &amp; Contact</h2>
         <p>
           These Terms are governed by the laws of India. For legal notices or questions, contact{" "}
-          <a href="mailto:legal@crushzo.com" className="font-bold text-[#017373] hover:underline">
-            legal@crushzo.com
+          <a href="mailto:privacy-policy@crushzo.com" className="font-bold text-[#017373] hover:underline">
+            privacy-policy@crushzo.com  
           </a>
           .
         </p>

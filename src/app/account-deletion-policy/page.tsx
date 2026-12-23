@@ -20,7 +20,7 @@ export default function AccountDeletionPolicyPage() {
       subtitle="Clear guidelines explaining what happens to your session, profile visibility, and personal data when you log out, deactivate, or permanently delete your Crushzo account."
       lastUpdated="December 3, 2026"
       badgeText="Account & Data Policy"
-      contactEmail="privacy@crushzo.com"
+      contactEmail="helpdesk@crushzo.com  "
       toc={TOC}
     >
       <section id="logout" className="space-y-3">

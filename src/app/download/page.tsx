@@ -72,6 +72,10 @@ export default function DownloadPage() {
               <Link href="/privacy-policy" className="text-[#017373] font-semibold hover:underline">
                 Privacy Policy
               </Link>
+              . Need help installing? Contact{" "}
+              <a href="mailto:info@crushzo.com" className="text-[#017373] font-semibold hover:underline">
+                info@crushzo.com
+              </a>
               .
             </p>
           </div>

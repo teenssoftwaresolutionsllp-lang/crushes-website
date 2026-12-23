@@ -20,7 +20,7 @@ export default function HiringScamNoticePage() {
       subtitle="Crushzo issues this public notice to warn job seekers and the general public against fraudulent recruitment and hiring scams conducted in our name."
       lastUpdated="December 3, 2026"
       badgeText="Public Notice"
-      contactEmail="careers@crushzo.com"
+      contactEmail="helpdesk@crushzo.com  "
       toc={TOC}
     >
       <section id="sec-4-1" className="space-y-3">
@@ -70,12 +70,12 @@ export default function HiringScamNoticePage() {
           <li>Preserve screenshots, email headers, phone numbers, and chat logs.</li>
           <li>
             Forward the details to{" "}
-            <a href="mailto:careers@crushzo.com" className="font-bold text-[#017373] hover:underline">
-              careers@crushzo.com
+            <a href="mailto:helpdesk@crushzo.com  " className="font-bold text-[#017373] hover:underline">
+              helpdesk@crushzo.com
             </a>{" "}
             or{" "}
             <a href="mailto:legal@crushzo.com" className="font-bold text-[#017373] hover:underline">
-              legal@crushzo.com
+              info@crushzo.com  
             </a>{" "}
             so we can investigate and take action, and report the incident to your local
             cybercrime authority.
