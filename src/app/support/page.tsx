@@ -172,10 +172,11 @@ export default function SupportPage() {
               <div className="flex items-center justify-between rounded-2xl bg-[#F2FDFE] border border-[#B8F2F6] px-4 py-3">
                 <span className="font-medium text-[#082F2F]">Privacy &amp; Data Requests</span>
                 <a
-                  href="mailto:helpdesk@crushzo.com"
+                  href="mailto:security@crushzo.com"
                   className="font-bold text-[#017373] hover:underline"
                 >
-                  helpdesk@crushzo.com</a>
+                  security@crushzo.com
+                </a>
               </div>
               <Link
                 href="/safety-guidelines"
