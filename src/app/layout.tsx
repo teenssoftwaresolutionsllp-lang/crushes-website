@@ -26,8 +26,8 @@ export const metadata: Metadata = {
     template: "%s | CrushZo",
   },
   icons: {
-    icon: "/crushzo-icon.png",
-    apple: "/crushzo-icon.png",
+    icon: "/crushzo-icon-v2.png",
+    apple: "/crushzo-icon-v2.png",
   },
   description:
     "Find your perfect match on Crushzo, India's KYC-verified 18+ dating app. Government ID + live selfie verification, Trust Scores, and meaningful city-first connections on iOS and Android.",

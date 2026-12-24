@@ -180,6 +180,105 @@ export default function PrivacyPolicyPage() {
             safety violations).
           </li>
         </ul>
+
+        <h3>Third-Party Service Providers</h3>
+        <p>
+          To operate Crushzo safely and reliably, we share only the necessary data with the
+          following trusted third-party service providers:
+        </p>
+        <ol className="space-y-3">
+          <li>
+            <strong>AWS Rekognition (Amazon Web Services)</strong>
+            <ul className="!list-[circle] pl-5 mt-1.5 space-y-1">
+              <li>
+                <strong>Purpose:</strong> Live selfie verification, Government ID face/document
+                verification (18+ KYC), and content moderation.
+              </li>
+              <li>
+                <strong>Data processed:</strong> Uploaded selfie, Government ID image, and profile
+                photos.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Cloudinary</strong>
+            <ul className="!list-[circle] pl-5 mt-1.5 space-y-1">
+              <li>
+                <strong>Purpose:</strong> Secure cloud storage and delivery of profile photos and
+                verification images.
+              </li>
+              <li>
+                <strong>Data processed:</strong> Uploaded images and media files.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Sightengine</strong>
+            <ul className="!list-[circle] pl-5 mt-1.5 space-y-1">
+              <li>
+                <strong>Purpose:</strong> Automated detection of AI-generated, deepfake, or heavily
+                altered profile photos to protect community authenticity.
+              </li>
+              <li>
+                <strong>Data processed:</strong> Uploaded profile photos.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Agora</strong>
+            <ul className="!list-[circle] pl-5 mt-1.5 space-y-1">
+              <li>
+                <strong>Purpose:</strong> Real-time in-app voice and video calling.
+              </li>
+              <li>
+                <strong>Data processed:</strong> Audio/video streams during active calls and call
+                session metadata (Crushzo does not record calls).
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Firebase Cloud Messaging (Google) &amp; Expo Push Service</strong>
+            <ul className="!list-[circle] pl-5 mt-1.5 space-y-1">
+              <li>
+                <strong>Purpose:</strong> Delivering push notifications for new messages, likes,
+                matches, and incoming calls.
+              </li>
+              <li>
+                <strong>Data processed:</strong> Device push notification token and notification
+                metadata.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>MSG91</strong>
+            <ul className="!list-[circle] pl-5 mt-1.5 space-y-1">
+              <li>
+                <strong>Purpose:</strong> Sending one-time password (OTP) SMS messages for mobile
+                number login and account verification.
+              </li>
+              <li>
+                <strong>Data processed:</strong> Phone number and OTP message.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Google Maps Platform (Google)</strong>
+            <ul className="!list-[circle] pl-5 mt-1.5 space-y-1">
+              <li>
+                <strong>Purpose:</strong> Location search and autocomplete so users can select
+                their city/location.
+              </li>
+              <li>
+                <strong>Data processed:</strong> Location search text and selected location
+                coordinates/city.
+              </li>
+            </ul>
+          </li>
+        </ol>
+        <p>
+          Each provider processes data strictly to provide its service to Crushzo and is subject to
+          its own security and privacy standards.
+        </p>
       </section>
 
       <section id="sec-1-5" className="space-y-3">
