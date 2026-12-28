@@ -160,10 +160,10 @@ export function LegalPageLayout({
                     Questions or reports related to this policy can be sent directly to:
                   </p>
                   <a
-                    href={`mailto:${contactEmail}`}
+                    href={`mailto:${contactEmail.trim()}`}
                     className="mt-2 inline-block text-sm font-bold text-[#017373] hover:underline break-all"
                   >
-                    {contactEmail}
+                    {contactEmail.trim()}
                   </a>
                 </div>
 

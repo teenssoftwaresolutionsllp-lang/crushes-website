@@ -60,7 +60,10 @@ export default function AccountLogoutDeactivationDeletionPolicyPage() {
         <ul>
           <li>
             <strong>Send an email to:</strong>{" "}
-            <a href="mailto:support@crushzo.com" className="font-bold text-[#017373] hover:underline">
+            <a
+              href="mailto:support@crushzo.com?subject=Account%20Deletion%20Request"
+              className="font-bold text-[#017373] hover:underline"
+            >
               support@crushzo.com
             </a>
           </li>
