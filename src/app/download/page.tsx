@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Smartphone, ShieldCheck, CheckCircle2, QrCode } from "lucide-react";
 import { StoreBadges } from "@/components/StoreBadges";
 import { QrCodeSvg } from "@/components/QrCodeSvg";
+import { SmartDownloadRedirect } from "@/components/SmartDownloadRedirect";
 
 export const metadata: Metadata = {
   title: "Download Crushzo — iOS & Android App (18+ Verified Dating)",
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
 export default function DownloadPage() {
   return (
     <section className="bg-gradient-to-b from-[#E8FCFD] via-[#F2FDFE] to-white py-16 sm:py-24">
+      <SmartDownloadRedirect />
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 space-y-6">

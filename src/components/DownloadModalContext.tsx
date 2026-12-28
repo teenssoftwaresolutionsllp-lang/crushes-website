@@ -120,7 +120,7 @@ export function DownloadModalProvider({ children }: { children: React.ReactNode 
                 </a>
 
                 <a
-                  href="https://play.google.com/store"
+                  href="https://play.google.com/store/apps/details?id=com.crushzo.app&hl=en_IN"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-between rounded-2xl bg-[#017373] px-4 py-3.5 text-white hover:bg-[#155749] transition-colors"

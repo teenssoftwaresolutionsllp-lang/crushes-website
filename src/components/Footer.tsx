@@ -48,7 +48,7 @@ export function Footer() {
                 <ArrowUpRight className="h-3.5 w-3.5" />
               </a>
               <a
-                href="https://play.google.com/store"
+                href="https://play.google.com/store/apps/details?id=com.crushzo.app&hl=en_IN"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full bg-[#017373] hover:bg-[#155749] px-4 py-2 text-xs font-semibold text-white transition-colors"
@@ -120,7 +120,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://play.google.com/store"
+                  href="https://play.google.com/store/apps/details?id=com.crushzo.app&hl=en_IN"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-cyan-100/85 hover:text-[#00E4E8] transition-colors"

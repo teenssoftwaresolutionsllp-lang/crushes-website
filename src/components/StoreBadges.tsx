@@ -41,7 +41,7 @@ export function StoreBadges({
       </a>
 
       <a
-        href="https://play.google.com/store"
+        href="https://play.google.com/store/apps/details?id=com.crushzo.app&hl=en_IN"
         target="_blank"
         rel="noopener noreferrer"
         className={`inline-flex items-center gap-3 rounded-full px-5 py-3 text-left transition-all hover:-translate-y-0.5 ${
