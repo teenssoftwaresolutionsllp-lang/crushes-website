@@ -49,7 +49,7 @@ const HOME_FAQS: FaqItem[] = [
   {
     question: "What does Crushzo Gold include?",
     answer:
-      "Crushzo Gold unlocks unlimited likes, the ability to see who viewed your profile, advanced compatibility filters, and priority profile boosts.",
+      "Female members enjoy all Crushzo features 100% free with no subscription required. For Male members, Crushzo Gold unlocks unlimited daily likes, seeing who liked and viewed your profile, advanced lifestyle and education filters, and priority profile boosts.",
   },
 ];
 
@@ -215,8 +215,8 @@ export default function HomePage() {
                 Elevate your matching experience
               </h2>
               <p className="text-base text-[#416666]">
-                Start free with full KYC safety, or upgrade to Crushzo Gold inside the mobile app
-                for unlimited likes and deeper insights.
+                Female members get all features 100% free. Male members can start free or upgrade
+                to Crushzo Gold inside the mobile app.
               </p>
             </div>
             <Link
@@ -228,71 +228,108 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {/* Free Member */}
-            <div className="rounded-3xl bg-[#F2FDFE] border border-[#B8F2F6] p-8 space-y-6">
-              <div>
-                <h3 className="text-xl font-bold text-[#082F2F]">Free Member</h3>
-                <p className="mt-1 text-sm text-[#416666]">
-                  Everything you need to verify, match, and chat safely.
-                </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {/* Female – Everything Free */}
+            <div className="rounded-3xl bg-[#E8FCFD]/80 border border-[#A7E3D4] p-7 space-y-6">
+              <div className="flex items-start justify-between gap-2">
+                <div>
+                  <h3 className="text-xl font-bold text-[#082F2F]">Female</h3>
+                  <p className="mt-1 text-sm text-[#416666]">
+                    Everything Free — no subscription ever required.
+                  </p>
+                </div>
+                <span className="rounded-full bg-[#017373] px-3 py-1 text-xs font-bold text-white shrink-0">
+                  100% Free
+                </span>
               </div>
               <ul className="space-y-3 text-sm text-[#082F2F]">
                 <li className="flex items-center gap-2.5">
-                  <Check className="h-4 w-4 text-[#017373]" />
-                  18+ Government ID + Live Selfie Verification
+                  <Check className="h-4 w-4 text-[#017373] shrink-0" />
+                  Unlimited daily likes &amp; full visibility
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <Check className="h-4 w-4 text-[#017373]" />
-                  Daily curated likes &amp; smart discovery feeds
+                  <Check className="h-4 w-4 text-[#017373] shrink-0" />
+                  See who liked &amp; viewed your profile
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <Check className="h-4 w-4 text-[#017373]" />
-                  Text, image &amp; audio messaging with matches
+                  <Check className="h-4 w-4 text-[#017373] shrink-0" />
+                  All advanced lifestyle &amp; education filters
                 </li>
-                <li className="flex items-center gap-2.5 text-[#416666]">
-                  <X className="h-4 w-4 text-cyan-300" />
-                  See who viewed your profile
+                <li className="flex items-center gap-2.5">
+                  <Check className="h-4 w-4 text-[#017373] shrink-0" />
+                  Unlimited text, image &amp; audio chats
                 </li>
-                <li className="flex items-center gap-2.5 text-[#416666]">
-                  <X className="h-4 w-4 text-cyan-300" />
-                  Advanced compatibility filters &amp; profile boost
+                <li className="flex items-center gap-2.5">
+                  <Check className="h-4 w-4 text-[#017373] shrink-0" />
+                  No payment or upgrade prompts
                 </li>
               </ul>
             </div>
 
-            {/* Crushzo Gold */}
-            <div className="rounded-3xl bg-gradient-to-br from-[#014E4E] via-[#013B3B] to-[#082F2F] text-white p-8 space-y-6 shadow-xl relative overflow-hidden">
-              <div className="flex items-center justify-between">
+            {/* Male Free */}
+            <div className="rounded-3xl bg-[#F2FDFE] border border-[#B8F2F6] p-7 space-y-6">
+              <div>
+                <h3 className="text-xl font-bold text-[#082F2F]">Male Free</h3>
+                <p className="mt-1 text-sm text-[#416666]">
+                  Limited Features — verify, match, and chat safely.
+                </p>
+              </div>
+              <ul className="space-y-3 text-sm text-[#082F2F]">
+                <li className="flex items-center gap-2.5">
+                  <Check className="h-4 w-4 text-[#017373] shrink-0" />
+                  18+ Government ID + Selfie KYC &amp; Trust Score
+                </li>
+                <li className="flex items-center gap-2.5">
+                  <Check className="h-4 w-4 text-[#017373] shrink-0" />
+                  Limited daily likes &amp; basic discovery
+                </li>
+                <li className="flex items-center gap-2.5">
+                  <Check className="h-4 w-4 text-[#017373] shrink-0" />
+                  Text, image &amp; audio chat + Block/Report
+                </li>
+                <li className="flex items-center gap-2.5 text-[#416666]">
+                  <X className="h-4 w-4 text-cyan-300 shrink-0" />
+                  See who liked or viewed your profile
+                </li>
+                <li className="flex items-center gap-2.5 text-[#416666]">
+                  <X className="h-4 w-4 text-cyan-300 shrink-0" />
+                  Advanced filters &amp; priority boost
+                </li>
+              </ul>
+            </div>
+
+            {/* Male Gold */}
+            <div className="rounded-3xl bg-gradient-to-br from-[#014E4E] via-[#013B3B] to-[#082F2F] text-white p-7 space-y-6 shadow-xl relative overflow-hidden">
+              <div className="flex items-center justify-between gap-2">
                 <div>
                   <h3 className="text-xl font-bold text-white flex items-center gap-2">
-                    Crushzo Gold
+                    Male Gold
                     <Crown className="h-5 w-5 text-amber-400" />
                   </h3>
                   <p className="mt-1 text-sm text-cyan-200/80">
-                    For members who want maximum visibility and control.
+                    All Premium Features unlocked.
                   </p>
                 </div>
-                <span className="rounded-full bg-[#017373] px-3 py-1 text-xs font-bold text-white">
+                <span className="rounded-full bg-[#017373] px-3 py-1 text-xs font-bold text-white shrink-0">
                   Popular
                 </span>
               </div>
               <ul className="space-y-3 text-sm text-cyan-50">
                 <li className="flex items-center gap-2.5">
-                  <Heart className="h-4 w-4 text-[#017373] fill-[#017373]" />
-                  <strong>Unlimited Likes</strong> across all discovery categories
+                  <Heart className="h-4 w-4 text-[#00F5FF] fill-[#00F5FF] shrink-0" />
+                  <strong>Unlimited Daily Likes</strong>
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <Eye className="h-4 w-4 text-[#00F5FF]" />
-                  <strong>See Profile Viewers</strong> in real time
+                  <Eye className="h-4 w-4 text-[#00F5FF] shrink-0" />
+                  <strong>See Who Liked &amp; Viewed</strong> your profile
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <SlidersHorizontal className="h-4 w-4 text-[#00E4E8]" />
-                  <strong>Advanced Compatibility Filters</strong> (lifestyle, education &amp; more)
+                  <SlidersHorizontal className="h-4 w-4 text-[#00E4E8] shrink-0" />
+                  <strong>Advanced Lifestyle &amp; Education</strong> filters
                 </li>
                 <li className="flex items-center gap-2.5">
-                  <Zap className="h-4 w-4 text-amber-400" />
-                  <strong>Priority Profile Boost</strong> in your city
+                  <Zap className="h-4 w-4 text-amber-400 shrink-0" />
+                  <strong>Priority Profile Boost</strong> + all Free features
                 </li>
               </ul>
               <div className="pt-2">
@@ -300,7 +337,7 @@ export default function HomePage() {
                   href="/gold"
                   className="cta-pink inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm"
                 >
-                  Compare Gold Benefits
+                  Compare All Plans
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>

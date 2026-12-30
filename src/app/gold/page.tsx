@@ -14,29 +14,29 @@ import { DownloadTriggerButton } from "@/components/DownloadTriggerButton";
 import { FinalDownloadCta } from "@/components/FinalDownloadCta";
 
 export const metadata: Metadata = {
-  title: "Crushzo Gold — Unlimited Likes, Profile Viewers & Priority Boost",
+  title: "Crushzo Subscriptions & Gold — Free for Women, Free & Gold for Men",
   description:
-    "Upgrade to Crushzo Gold inside the Crushzo mobile app for unlimited likes, real-time profile viewers, advanced compatibility filters, and priority profile boosts.",
+    "Female users enjoy all Crushzo features 100% free. Male users can start free or upgrade to Crushzo Gold for unlimited likes, profile likes & viewers, advanced filters, and priority boost.",
 };
 
 const GOLD_PERKS = [
   {
     icon: Heart,
-    title: "Unlimited Likes",
+    title: "Unlimited Daily Likes",
     description:
       "Never hit a daily limit. Express interest freely across Active Now, Near You, and Similar Interests feeds.",
     accent: "bg-[#017373]/10 text-[#017373]",
   },
   {
     icon: Eye,
-    title: "See Who Viewed Your Profile",
+    title: "See Who Liked & Viewed You",
     description:
-      "Know exactly which verified members checked out your profile and return the interest right away.",
+      "Know exactly which verified members liked or checked out your profile and return the interest right away.",
     accent: "bg-[#E8FCFD] text-[#017373]",
   },
   {
     icon: SlidersHorizontal,
-    title: "Advanced Compatibility Filters",
+    title: "Advanced Lifestyle & Education Filters",
     description:
       "Filter matches with precision by education, profession, food & lifestyle habits, languages, and intentions.",
     accent: "bg-[#D6FAFD] text-[#017373]",
@@ -51,14 +51,66 @@ const GOLD_PERKS = [
 ];
 
 const COMPARISON_ROWS = [
-  { feature: "18+ Government ID + Selfie KYC", free: true, gold: true },
-  { feature: "Trust Score & Compatibility Matching", free: true, gold: true },
-  { feature: "Text, Image & Audio Chat with Matches", free: true, gold: true },
-  { feature: "One-Tap Block, Report & Unmatch", free: true, gold: true },
-  { feature: "Unlimited Daily Likes", free: false, gold: true },
-  { feature: "See Who Viewed Your Profile", free: false, gold: true },
-  { feature: "Advanced Lifestyle & Education Filters", free: false, gold: true },
-  { feature: "Priority Profile Boost", free: false, gold: true },
+  {
+    feature: "18+ Government ID & Selfie KYC",
+    female: true,
+    maleFree: true,
+    maleGold: true,
+  },
+  {
+    feature: "Trust Score & Compatibility Matching",
+    female: true,
+    maleFree: true,
+    maleGold: true,
+  },
+  {
+    feature: "Basic Profile Discovery",
+    female: true,
+    maleFree: true,
+    maleGold: true,
+  },
+  {
+    feature: "Text, Image & Audio Chat with Matches",
+    female: true,
+    maleFree: true,
+    maleGold: true,
+  },
+  {
+    feature: "One-Tap Block, Report & Unmatch",
+    female: true,
+    maleFree: true,
+    maleGold: true,
+  },
+  {
+    feature: "Unlimited Daily Likes",
+    female: true,
+    maleFree: false,
+    maleGold: true,
+  },
+  {
+    feature: "See Who Liked Your Profile",
+    female: true,
+    maleFree: false,
+    maleGold: true,
+  },
+  {
+    feature: "See Who Viewed Your Profile",
+    female: true,
+    maleFree: false,
+    maleGold: true,
+  },
+  {
+    feature: "Advanced Lifestyle & Education Filters",
+    female: true,
+    maleFree: false,
+    maleGold: true,
+  },
+  {
+    feature: "Priority Profile Boost",
+    female: true,
+    maleFree: false,
+    maleGold: true,
+  },
 ];
 
 export default function GoldPage() {
@@ -69,23 +121,25 @@ export default function GoldPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center space-y-6">
           <span className="inline-flex items-center gap-2 rounded-full bg-amber-400/15 border border-amber-400/30 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-amber-300">
             <Crown className="h-4 w-4" />
-            Crushzo Gold Membership
+            Crushzo Subscriptions &amp; Gold
           </span>
           <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl max-w-3xl mx-auto leading-tight">
-            Match faster with <span className="text-[#00E4E8]">Crushzo Gold</span>
+            100% Free for Women.{" "}
+            <span className="text-[#00E4E8]">Crushzo Gold</span> for Men.
           </h1>
           <p className="max-w-2xl mx-auto text-base sm:text-lg text-cyan-100/80 leading-relaxed">
-            Keep the same strict 18+ KYC-verified community, and unlock unlimited likes, profile
-            viewer insights, and priority visibility directly inside the Crushzo mobile app.
+            Female members enjoy every Crushzo feature completely free with no subscription
+            required. Male members can use core matching features for free or upgrade to Crushzo
+            Gold in the app.
           </p>
           <div className="pt-2 flex flex-wrap items-center justify-center gap-4">
             <DownloadTriggerButton>
               <Crown className="h-4 w-4" />
-              Get Gold in the App
+              Get Crushzo App
             </DownloadTriggerButton>
             <span className="inline-flex items-center gap-1.5 text-xs text-cyan-200/80">
               <ShieldCheck className="h-4 w-4 text-[#00E4E8]" />
-              Managed via App Store &amp; Google Play
+              Gold managed via App Store &amp; Google Play
             </span>
           </div>
         </div>
@@ -96,10 +150,11 @@ export default function GoldPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto space-y-3 mb-12">
             <h2 className="font-display text-3xl sm:text-4xl text-[#082F2F]">
-              Everything included with Gold
+              All-access perks included
             </h2>
             <p className="text-base text-[#416666]">
-              Designed to help you spend less time waiting and more time having real conversations.
+              Unlocked automatically for all verified Female members and available to Male members
+              with Crushzo Gold.
             </p>
           </div>
 
@@ -129,44 +184,71 @@ export default function GoldPage() {
 
       {/* Comparison Table */}
       <section className="py-16 sm:py-24 bg-white border-t border-[#B8F2F6]">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="text-center space-y-3 mb-10">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[#E8FCFD] px-3.5 py-1 text-xs font-bold text-[#017373]">
               <Sparkles className="h-3.5 w-3.5" />
               Plan Comparison
             </span>
             <h2 className="font-display text-3xl sm:text-4xl text-[#082F2F]">
-              Free Member vs. Crushzo Gold
+              Compare Crushzo Plans
             </h2>
+            <p className="text-sm sm:text-base text-[#416666] max-w-2xl mx-auto">
+              Female – Everything Free • Male Free – Limited Features • Male Gold – All Premium
+              Features
+            </p>
           </div>
 
-          <div className="overflow-hidden rounded-3xl border border-[#B8F2F6] bg-white shadow-sm">
-            <div className="grid grid-cols-12 bg-[#F2FDFE] border-b border-[#B8F2F6] px-6 py-4 text-xs sm:text-sm font-bold text-[#082F2F]">
-              <div className="col-span-6">Feature</div>
-              <div className="col-span-3 text-center">Free</div>
-              <div className="col-span-3 text-center text-[#017373]">Gold</div>
-            </div>
-            <div className="divide-y divide-[#B8F2F6]">
-              {COMPARISON_ROWS.map((row) => (
-                <div
-                  key={row.feature}
-                  className="grid grid-cols-12 items-center px-6 py-4 text-sm"
-                >
-                  <div className="col-span-6 font-medium text-[#082F2F] pr-2">
-                    {row.feature}
-                  </div>
-                  <div className="col-span-3 flex justify-center">
-                    {row.free ? (
-                      <Check className="h-5 w-5 text-[#017373]" aria-label="Included" />
-                    ) : (
-                      <X className="h-5 w-5 text-cyan-200" aria-label="Not included" />
-                    )}
-                  </div>
-                  <div className="col-span-3 flex justify-center">
-                    <Check className="h-5 w-5 text-[#017373]" aria-label="Included" />
-                  </div>
+          <div className="overflow-x-auto rounded-3xl border border-[#B8F2F6] bg-white shadow-sm">
+            <div className="min-w-[560px]">
+              <div className="grid grid-cols-12 bg-[#F2FDFE] border-b border-[#B8F2F6] px-6 py-4 text-xs sm:text-sm font-bold text-[#082F2F] items-center">
+                <div className="col-span-6">Feature</div>
+                <div className="col-span-2 text-center">
+                  <div className="text-[#017373]">Female</div>
+                  <div className="text-[11px] font-medium text-[#416666]">Everything Free</div>
                 </div>
-              ))}
+                <div className="col-span-2 text-center">
+                  <div>Male Free</div>
+                  <div className="text-[11px] font-medium text-[#416666]">Limited</div>
+                </div>
+                <div className="col-span-2 text-center">
+                  <div className="text-[#017373]">Male Gold</div>
+                  <div className="text-[11px] font-medium text-[#416666]">All Premium</div>
+                </div>
+              </div>
+              <div className="divide-y divide-[#B8F2F6]">
+                {COMPARISON_ROWS.map((row) => (
+                  <div
+                    key={row.feature}
+                    className="grid grid-cols-12 items-center px-6 py-4 text-sm"
+                  >
+                    <div className="col-span-6 font-medium text-[#082F2F] pr-2">
+                      {row.feature}
+                    </div>
+                    <div className="col-span-2 flex justify-center">
+                      {row.female ? (
+                        <Check className="h-5 w-5 text-[#017373]" aria-label="Included" />
+                      ) : (
+                        <X className="h-5 w-5 text-cyan-200" aria-label="Not included" />
+                      )}
+                    </div>
+                    <div className="col-span-2 flex justify-center">
+                      {row.maleFree ? (
+                        <Check className="h-5 w-5 text-[#017373]" aria-label="Included" />
+                      ) : (
+                        <X className="h-5 w-5 text-cyan-200" aria-label="Not included" />
+                      )}
+                    </div>
+                    <div className="col-span-2 flex justify-center">
+                      {row.maleGold ? (
+                        <Check className="h-5 w-5 text-[#017373]" aria-label="Included" />
+                      ) : (
+                        <X className="h-5 w-5 text-cyan-200" aria-label="Not included" />
+                      )}
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
 
@@ -187,8 +269,8 @@ export default function GoldPage() {
       </section>
 
       <FinalDownloadCta
-        title="Unlock Crushzo Gold on your phone"
-        subtitle="Download Crushzo on iOS or Android, complete your 18+ KYC verification, and upgrade to Gold in Settings."
+        title="Join Crushzo on your phone"
+        subtitle="Download Crushzo on iOS or Android and complete your 18+ KYC verification. Female accounts unlock everything free; Male accounts can upgrade to Gold anytime."
       />
     </>
   );
